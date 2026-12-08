@@ -171,7 +171,6 @@ local function create_panel()
           callback = function() M.open_tasklist() end,
           desc = 'task list',
         },
-        ['?'] = 'help',
       }, config.mappings)
       TreePanel.apply_default_mappings(panel, mappings)
       if config.on_attach then config.on_attach(panel, buf) end
